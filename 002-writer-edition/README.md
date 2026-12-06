@@ -28,4 +28,4 @@ npm test
 npx wrangler@4.50.0 pages deploy . --project-name writer-edition --branch main
 ```
 
-首次部署先运行 `npx wrangler@4.50.0 pages project create writer-edition --production-branch main`。使用 Cloudflare 支持的环境变量提供令牌，不要写入源码。
+首次部署先运行 `npx wrangler@4.50.0 pages project create writer-edition --production-branch main`。使用 Cloudflare 支持的环境变量提供令牌，不要写入源码。使用 Account API Token 时还需要设置 `CLOUDFLARE_ACCOUNT_ID`（当前项目为 `7ad933fcf2d70e34be9bd8836e606c3d`），避免 CLI 查询用户 memberships 失败。

@@ -30,6 +30,7 @@ function renderQuestion() {
   $('options').replaceChildren(...q.options.map((option, index) => {
     const button = document.createElement('button');
     button.className = `option${answers[current] === index ? ' selected' : ''}`;
+    button.setAttribute('aria-pressed', String(answers[current] === index));
     const letter = document.createElement('span');
     letter.className = 'option-letter'; letter.textContent = 'ABCD'[index];
     const text = document.createElement('span'); text.textContent = option;
