@@ -1,0 +1,6 @@
+{
+  "name": "writer-edition",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test quiz.test.js", "start": "python3 -m http.server 4173", "deploy": "npx wrangler@4.50.0 pages deploy . --project-name writer-edition --branch main" }
+}
